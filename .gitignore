@@ -1,0 +1,27 @@
+# environment variables (API keys)
+.env
+
+# virtual environment
+.venv/
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# user conversation data (optional)
+data/memory.json
+
+# logs
+*.log
+
+# streamlit cache (if using frontend)
+.streamlit/
